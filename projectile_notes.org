@@ -1,0 +1,13 @@
+# TITLE : NOTES ON THE PROJECTILE SIMULATION
+# AUTHOR: Marios Spyrou
+
+So you first import the libraries needed for scientific computing
+
+then you determine the constants
+
+then set up the input function for the user to be able to give variables
+
+Always use float when it comes to input because the user input returns
+a string which we then have to convert to a float
+
+
